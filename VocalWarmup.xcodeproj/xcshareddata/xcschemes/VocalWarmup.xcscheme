@@ -16,7 +16,7 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "5FF909BB2FE1FA780075BCFF"
-               BuildableName = "VocalWarmup.app"
+               BuildableName = "VocalPracticer.app"
                BlueprintName = "VocalWarmup"
                ReferencedContainer = "container:VocalWarmup.xcodeproj">
             </BuildableReference>
@@ -46,7 +46,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "5FF909BB2FE1FA780075BCFF"
-            BuildableName = "VocalWarmup.app"
+            BuildableName = "VocalPracticer.app"
             BlueprintName = "VocalWarmup"
             ReferencedContainer = "container:VocalWarmup.xcodeproj">
          </BuildableReference>
@@ -63,7 +63,7 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "5FF909BB2FE1FA780075BCFF"
-            BuildableName = "VocalWarmup.app"
+            BuildableName = "VocalPracticer.app"
             BlueprintName = "VocalWarmup"
             ReferencedContainer = "container:VocalWarmup.xcodeproj">
          </BuildableReference>
